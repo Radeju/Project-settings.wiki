@@ -34,11 +34,11 @@ We use Git flow. We define following types of branches
 - we use StyleCop settings for formatting all of the files
 - namespaces are sorted and grouped - you can set it up in __*Visual Studio -> Tools -> Options -> Text Editor -> C# -> Advanced*__
 
-###Tests
+### Tests
 - we write tests as full sentences with underscores, e.g. **When_creating_machine_And_wrong_identifier_Then_bad_request_response()**
 - only capitalize **When**, **And** and **Then**
 
-###Order of sections within a class
+### Order of sections within a class
 1. Const
 2. Fields
 3. Constructors
