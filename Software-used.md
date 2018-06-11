@@ -1,7 +1,9 @@
-**Some of the software that we are using (although you are free to install whatever you want):**
+**Some of the useful software:**
 - **SourceTree** - GUI for Git
 - **Visual Studio 2017** - for .NET Core development
 - **Postman** - for querying 
+- **Docker** - for containers
+- **Kubernetes** - for kubernetes orchestrator
 - **LINQPad** - for quick tests of LINQ queries
 - **OneNote** - taking notes
 - **Visual Studio Code** - lightweight environment
