@@ -1,6 +1,6 @@
 # 1. Git conventions
 ### Setup
-We use Git flow. We define following types of branches
+I use Git flow. I define following types of branches
 - **master** branch - can only be updated through a pull request. There are no commits directly to the master.
 - **develop** branch - all feature branches are pull requesting to develop. 
 - **feat/my_feature_name** bran - a feature branch is located with _/feat_ folder. 
@@ -24,18 +24,18 @@ We use Git flow. We define following types of branches
 # 2. Code conventions
 
 ### C# conventions
-- for code formatting we use standard Visual Studio formats, e.g. an opening/ending bracket is always in separate line
+- for code formatting I use standard Visual Studio formats, e.g. an opening/ending bracket is always in separate line
 - all consts are written in capslock with underscores as words separates, e.g. **const int MY_CONSTANT_NAME**
 - private fields are written with underscore before them, e.g. **private string _myField**
-- for primitive types we use explicit types
-- for all non-primitive types we use vars
+- for primitive types I use explicit types
+- for all non-primitive types I use vars
 - each *.cs* file should contain maximum of 1 class, apart from special cases
 - each interface method should be commented with summary (/// description)
-- we use StyleCop settings for formatting all of the files
+- I use StyleCop settings for formatting all of the files
 - namespaces are sorted and grouped - you can set it up in __*Visual Studio -> Tools -> Options -> Text Editor -> C# -> Advanced*__
 
 ### Tests
-- we write tests as full sentences with underscores, e.g. **When_creating_machine_And_wrong_identifier_Then_bad_request_response()**
+- I write tests as full sentences with underscores, e.g. **When_creating_machine_And_wrong_identifier_Then_bad_request_response()**
 - only capitalize **When**, **And** and **Then**
 
 ### Order of sections within a class
