@@ -17,6 +17,6 @@
 
 **Alt + F12** sneak peek implementation from within current file without going anywhere
 
-**Ctrl + - ** go back to where coursor was placed
+**Ctrl + -** go back to where cursor was placed
 
 **Ctrl + shift + -** go forward to where cursor was placed. Useful if you had navigated back and now want to go forward to where you had been
