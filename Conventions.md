@@ -35,6 +35,7 @@ I use Git flow. I define following types of branches
 - each interface method should be commented with summary (/// description)
 - I use StyleCop settings for formatting all of the files
 - namespaces are sorted and grouped - you can set it up in __*Visual Studio -> Tools -> Options -> Text Editor -> C# -> Advanced*__
+- enumeration should have singular name and should **not** have Enum suffix in their names. More [details](https://docs.microsoft.com/en-us/previous-versions/dotnet/netframework-1.1/4x252001(v=vs.71))
 
 ### Tests
 - I write tests as full sentences with underscores, e.g. **When_creating_machine_And_wrong_identifier_Then_bad_request_response()**
