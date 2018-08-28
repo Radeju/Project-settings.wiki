@@ -6,6 +6,7 @@
 - **Kubernetes** - for kubernetes orchestrator
 - **LINQPad** - for quick tests of LINQ queries
 - **OneNote** - taking notes
+- **ILSpy** - .NET Decompiler
 - **Visual Studio Code** - lightweight environment
 - **PowerShell** - command line tool
 - **Azure CLI** - azure command line tool
@@ -24,3 +25,12 @@
 - **GitHub Extension for Visual Studio** - for Git manipulation
 - **Visual Studio Spell Checker** - checks spellings of strings and comments 
 - **VSColorOutput** - colors the output window in Visual Studio
+
+**Visual Studio Code plugins:**
+- **REST Client**
+- **Azure CLI Tools**
+- **PowerShell**
+- **Docker**
+- **vscode-icons**
+- **Debugger for Chrome**
+- **ESLint**
