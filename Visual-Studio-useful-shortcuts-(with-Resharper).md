@@ -1,5 +1,7 @@
 **Ctrl + shift + space** this shows all parameters together with description
+
 **Ctrl + alt + <- / ->** selects consecutive blocks within the code i.e. parameters, parentheses etc.
+
 
 **Ctrl + T** search for keyword everywhere from all solution items
 
