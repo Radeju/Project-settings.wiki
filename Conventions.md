@@ -20,6 +20,8 @@ I use Git flow. I define following types of branches
 - do not be afraid to do feature branches to feature branches. In such case however, do not stack _/feat_ folder
 - it is okay to do pull requests to feature branches
 - when there are too many commits simply squash them when merging in VSTS. Be pragmatic about *too many*
+- both **hotfix/** and **release/** branches have to be merged both into **master** and **develop** branches
+- each *test* and *new_feature* pull requests need to have at couple of approvers
 
 # 2. Code conventions
 
